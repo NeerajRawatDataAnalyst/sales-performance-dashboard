@@ -15,7 +15,7 @@ An end-to-end sales analytics solution covering **16,500+ order lines across 3 y
 |---|---|
 | **Project Name** | Sales Performance Dashboard |
 | **Tools / Technologies** | Power BI Desktop, Power BI Service, DAX, Power Query (M), Star-Schema Data Modelling, CSV / Excel, Git |
-| **Role** | Power BI Developer |
+| **Role** | BI Architect · Semantic Modelling & Power BI Development |
 | **Domain** | Sales & Distribution |
 | **Data** | 5 tables · 16,557 sales lines · 400 customers · 44 products · 12 sales reps · Jan 2024 – Nov 2026 |
 
@@ -153,3 +153,6 @@ sales-performance-dashboard/
 3. Create the measures from `dax/measures.dax` and refresh.
 
 > **Note:** The dataset is synthetic and was generated for portfolio purposes. It contains no real company or customer data.
+
+---
+<sub>Part of the <a href="https://github.com/NeerajRawatDataAnalyst">Neeraj Rawat — Data & AI Architecture portfolio</a> (BI & Semantic Modelling track).</sub>
