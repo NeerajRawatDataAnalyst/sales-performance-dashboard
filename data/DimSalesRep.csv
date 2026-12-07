@@ -1,0 +1,13 @@
+SalesRepKey,SalesRepName,Region,HireDate
+1,Rep N1,North,2019-05-16
+2,Rep N2,North,2023-03-09
+3,Rep N3,North,2021-07-04
+4,Rep S1,South,2020-07-25
+5,Rep S2,South,2019-09-14
+6,Rep S3,South,2022-01-22
+7,Rep W1,West,2023-03-19
+8,Rep W2,West,2021-11-02
+9,Rep W3,West,2021-07-21
+10,Rep E1,East,2020-10-18
+11,Rep E2,East,2022-02-04
+12,Rep E3,East,2019-05-12

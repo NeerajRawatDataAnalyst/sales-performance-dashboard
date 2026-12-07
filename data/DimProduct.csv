@@ -1,0 +1,45 @@
+ProductKey,ProductSKU,ProductName,Category,Subcategory,UnitPrice,UnitCost,LaunchDate
+1,SKU-0001,Laptops Model A586,Electronics,Laptops,751.74,547.43,2022-05-21
+2,SKU-0002,Laptops Model B628,Electronics,Laptops,938.06,691.16,2021-08-15
+3,SKU-0003,Laptops Model C447,Electronics,Laptops,821.44,665.93,2022-01-10
+4,SKU-0004,Laptops Model D528,Electronics,Laptops,943.49,674.56,2023-08-29
+5,SKU-0005,Monitors Model A126,Electronics,Monitors,158.9,122.33,2023-06-15
+6,SKU-0006,Monitors Model B150,Electronics,Monitors,375.77,295.9,2022-05-18
+7,SKU-0007,Monitors Model C147,Electronics,Monitors,153.1,114.7,2022-11-18
+8,SKU-0008,Monitors Model D771,Electronics,Monitors,406.64,312.21,2021-09-22
+9,SKU-0009,Accessories Model A242,Electronics,Accessories,62.05,50.37,2023-07-29
+10,SKU-0010,Accessories Model B678,Electronics,Accessories,53.69,44.02,2023-08-18
+11,SKU-0011,Accessories Model C962,Electronics,Accessories,28.02,22.84,2022-11-21
+12,SKU-0012,Accessories Model D402,Electronics,Accessories,25.96,18.89,2022-02-15
+13,SKU-0013,Chairs Model A936,Furniture,Chairs,161.06,105.26,2023-07-30
+14,SKU-0014,Chairs Model B954,Furniture,Chairs,181.91,115.58,2022-11-18
+15,SKU-0015,Chairs Model C207,Furniture,Chairs,211.15,129.5,2021-12-08
+16,SKU-0016,Chairs Model D505,Furniture,Chairs,296.97,189.94,2021-10-30
+17,SKU-0017,Desks Model A243,Furniture,Desks,370.65,255.47,2023-02-12
+18,SKU-0018,Desks Model B183,Furniture,Desks,515.92,324.99,2023-08-29
+19,SKU-0019,Desks Model C754,Furniture,Desks,583.38,409.87,2022-05-08
+20,SKU-0020,Desks Model D648,Furniture,Desks,488.43,334.63,2022-04-09
+21,SKU-0021,Storage Model A271,Furniture,Storage,199.53,120.39,2021-10-23
+22,SKU-0022,Storage Model B657,Furniture,Storage,226.7,143.22,2022-08-05
+23,SKU-0023,Storage Model C551,Furniture,Storage,99.08,66.48,2023-07-09
+24,SKU-0024,Storage Model D832,Furniture,Storage,169.14,99.04,2022-08-11
+25,SKU-0025,Paper Model A700,Office Supplies,Paper,8.96,4.7,2021-07-22
+26,SKU-0026,Paper Model B676,Office Supplies,Paper,6.9,3.4,2022-10-06
+27,SKU-0027,Paper Model C191,Office Supplies,Paper,7.7,3.24,2021-10-12
+28,SKU-0028,Paper Model D491,Office Supplies,Paper,19.95,8.53,2022-12-27
+29,SKU-0029,Binders Model A567,Office Supplies,Binders,14.68,7.42,2023-09-21
+30,SKU-0030,Binders Model B523,Office Supplies,Binders,12.5,5.54,2022-07-09
+31,SKU-0031,Binders Model C387,Office Supplies,Binders,14.95,7.1,2023-04-11
+32,SKU-0032,Binders Model D292,Office Supplies,Binders,13.2,7.16,2021-11-26
+33,SKU-0033,Writing Instruments Model A770,Office Supplies,Writing Instruments,16.39,6.91,2023-05-10
+34,SKU-0034,Writing Instruments Model B366,Office Supplies,Writing Instruments,6.93,3.54,2023-03-12
+35,SKU-0035,Writing Instruments Model C976,Office Supplies,Writing Instruments,6.72,2.71,2022-01-15
+36,SKU-0036,Writing Instruments Model D701,Office Supplies,Writing Instruments,12.02,5.19,2021-07-27
+37,SKU-0037,Coffee Machines Model A464,Appliances,Coffee Machines,273.98,172.2,2022-07-16
+38,SKU-0038,Coffee Machines Model B559,Appliances,Coffee Machines,259.66,154.8,2023-01-13
+39,SKU-0039,Coffee Machines Model C123,Appliances,Coffee Machines,157.55,97.65,2023-09-17
+40,SKU-0040,Coffee Machines Model D140,Appliances,Coffee Machines,191.5,125.22,2021-12-21
+41,SKU-0041,Air Purifiers Model A430,Appliances,Air Purifiers,333.88,226.95,2023-03-31
+42,SKU-0042,Air Purifiers Model B653,Appliances,Air Purifiers,207.83,130.06,2023-09-26
+43,SKU-0043,Air Purifiers Model C170,Appliances,Air Purifiers,217.28,144.65,2022-12-13
+44,SKU-0044,Air Purifiers Model D579,Appliances,Air Purifiers,363.53,238.62,2023-07-17

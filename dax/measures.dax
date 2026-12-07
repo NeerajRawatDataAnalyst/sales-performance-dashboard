@@ -1,0 +1,141 @@
+// =====================================================================
+// Sales Performance Dashboard — DAX measure library
+// Model: FactSales, FactSalesTarget, DimDate, DimProduct, DimCustomer,
+//        DimRegion, DimSalesRep  (star schema, single-direction filters)
+// =====================================================================
+
+// ---------- Date table (calculated table, mark as Date Table) ----------
+DimDate =
+VAR _cal = CALENDAR ( DATE ( 2024, 1, 1 ), DATE ( 2026, 12, 31 ) )
+RETURN
+    ADDCOLUMNS (
+        _cal,
+        "Year", YEAR ( [Date] ),
+        "Quarter", "Q" & QUARTER ( [Date] ),
+        "Month No", MONTH ( [Date] ),
+        "Month", FORMAT ( [Date], "MMM" ),
+        "Year-Month", FORMAT ( [Date], "YYYY-MM" ),
+        "Month Start", DATE ( YEAR ( [Date] ), MONTH ( [Date] ), 1 ),
+        "Weekday", FORMAT ( [Date], "ddd" ),
+        "Is Weekend", WEEKDAY ( [Date], 2 ) > 5
+    )
+
+// ---------- Base measures ----------
+Gross Sales = SUM ( FactSales[SalesAmount] )
+
+Total Revenue =
+CALCULATE ( SUM ( FactSales[SalesAmount] ), FactSales[Returned] = "No" )
+
+Total Cost =
+CALCULATE ( SUM ( FactSales[TotalCost] ), FactSales[Returned] = "No" )
+
+Gross Profit = [Total Revenue] - [Total Cost]
+
+Gross Margin % = DIVIDE ( [Gross Profit], [Total Revenue] )
+
+Units Sold =
+CALCULATE ( SUM ( FactSales[Quantity] ), FactSales[Returned] = "No" )
+
+Orders =
+CALCULATE ( DISTINCTCOUNT ( FactSales[OrderID] ), FactSales[Returned] = "No" )
+
+Avg Order Value = DIVIDE ( [Total Revenue], [Orders] )
+
+Active Customers =
+CALCULATE ( DISTINCTCOUNT ( FactSales[CustomerKey] ), FactSales[Returned] = "No" )
+
+Revenue per Customer = DIVIDE ( [Total Revenue], [Active Customers] )
+
+Avg Discount % (weighted) =
+DIVIDE (
+    SUMX ( FactSales, FactSales[DiscountPct] * FactSales[Quantity] * FactSales[UnitPrice] ),
+    SUMX ( FactSales, FactSales[Quantity] * FactSales[UnitPrice] )
+)
+
+Return Rate % =
+DIVIDE (
+    CALCULATE ( COUNTROWS ( FactSales ), FactSales[Returned] = "Yes" ),
+    COUNTROWS ( FactSales )
+)
+
+// ---------- Targets ----------
+Sales Target = SUM ( FactSalesTarget[SalesTarget] )
+
+Target Variance = [Total Revenue] - [Sales Target]
+
+Target Attainment % = DIVIDE ( [Total Revenue], [Sales Target] )
+
+// ---------- Time intelligence ----------
+Revenue YTD = TOTALYTD ( [Total Revenue], DimDate[Date] )
+
+Revenue PY = CALCULATE ( [Total Revenue], SAMEPERIODLASTYEAR ( DimDate[Date] ) )
+
+Revenue PY YTD = CALCULATE ( [Revenue YTD], SAMEPERIODLASTYEAR ( DimDate[Date] ) )
+
+Revenue YoY % = DIVIDE ( [Total Revenue] - [Revenue PY], [Revenue PY] )
+
+Gross Profit PY = CALCULATE ( [Gross Profit], SAMEPERIODLASTYEAR ( DimDate[Date] ) )
+
+Orders PY = CALCULATE ( [Orders], SAMEPERIODLASTYEAR ( DimDate[Date] ) )
+
+Revenue Rolling 3M =
+CALCULATE (
+    [Total Revenue],
+    DATESINPERIOD ( DimDate[Date], MAX ( DimDate[Date] ), -3, MONTH )
+)
+
+Revenue MoM % =
+VAR _prev = CALCULATE ( [Total Revenue], DATEADD ( DimDate[Date], -1, MONTH ) )
+RETURN DIVIDE ( [Total Revenue] - _prev, _prev )
+
+// ---------- Ranking & Top N ----------
+Product Revenue Rank =
+RANKX ( ALLSELECTED ( DimProduct[ProductName] ), [Total Revenue], , DESC, DENSE )
+
+Top 10 Product Revenue =
+IF ( [Product Revenue Rank] <= 10, [Total Revenue] )
+
+Rep Revenue Rank =
+RANKX ( ALLSELECTED ( DimSalesRep[SalesRepName] ), [Total Revenue], , DESC, DENSE )
+
+Category Share % =
+DIVIDE ( [Total Revenue], CALCULATE ( [Total Revenue], ALLSELECTED ( DimProduct[Category] ) ) )
+
+// ---------- Sales rep attainment (rep share of regional target) ----------
+Rep Target =
+// evaluated per rep: the rep's region target split evenly across reps in that region
+VAR _region = SELECTEDVALUE ( DimSalesRep[Region] )
+VAR _repsInRegion =
+    CALCULATE (
+        DISTINCTCOUNT ( DimSalesRep[SalesRepKey] ),
+        REMOVEFILTERS ( DimSalesRep ),
+        DimSalesRep[Region] = _region
+    )
+VAR _regionTarget =
+    CALCULATE ( [Sales Target], DimRegion[Region] = _region )
+RETURN
+    IF ( NOT ISBLANK ( _region ), DIVIDE ( _regionTarget, _repsInRegion ) )
+
+Rep Attainment % = DIVIDE ( [Total Revenue], [Rep Target] )
+
+// ---------- Conditional formatting & labels ----------
+Attainment Colour =
+SWITCH (
+    TRUE (),
+    [Target Attainment %] >= 1, "#1AAB40",
+    [Target Attainment %] >= 0.9, "#D9B300",
+    "#D64550"
+)
+
+YoY Arrow =
+VAR _g = [Revenue YoY %]
+RETURN IF ( ISBLANK ( _g ), BLANK (), IF ( _g >= 0, "▲ ", "▼ " ) & FORMAT ( ABS ( _g ), "0.0%" ) & " vs PY" )
+
+KPI Subtitle Target = "Target " & FORMAT ( [Sales Target], "$#,0.00,,M" )
+
+// ---------- Row-Level Security (Modeling > Manage roles) ----------
+// Static roles, one per region — table filter on DimRegion:
+//   Role "North Manager":  [Region] = "North"
+//   Role "South Manager":  [Region] = "South"   (etc.)
+// Dynamic alternative with a UserRegion mapping table (UserEmail, Region):
+//   DimRegion filter:  [Region] IN CALCULATETABLE ( VALUES ( UserRegion[Region] ), UserRegion[UserEmail] = USERPRINCIPALNAME () )

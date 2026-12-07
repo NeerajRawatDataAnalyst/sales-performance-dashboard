@@ -1,0 +1,401 @@
+CustomerKey,CustomerID,CustomerName,Segment,City,Region,Country,FirstPurchaseDate
+1,C00001,Customer 0001,Corporate,Surat,West,India,2024-02-05
+2,C00002,Customer 0002,Corporate,Kochi,South,India,2024-01-01
+3,C00003,Customer 0003,Corporate,Kolkata,East,India,2024-01-15
+4,C00004,Customer 0004,Small Business,Patna,East,India,2024-05-27
+5,C00005,Customer 0005,Corporate,Patna,East,India,2024-04-30
+6,C00006,Customer 0006,Corporate,Jaipur,North,India,2024-05-16
+7,C00007,Customer 0007,Consumer,Ahmedabad,West,India,2024-02-08
+8,C00008,Customer 0008,Consumer,Pune,West,India,2024-01-15
+9,C00009,Customer 0009,Consumer,Kochi,South,India,2024-02-21
+10,C00010,Customer 0010,Consumer,Patna,East,India,2024-02-24
+11,C00011,Customer 0011,Consumer,Hyderabad,South,India,2024-02-21
+12,C00012,Customer 0012,Corporate,Bhubaneswar,East,India,2024-05-01
+13,C00013,Customer 0013,Consumer,Pune,West,India,2024-01-11
+14,C00014,Customer 0014,Small Business,Chennai,South,India,2024-02-01
+15,C00015,Customer 0015,Consumer,Chandigarh,North,India,2024-02-01
+16,C00016,Customer 0016,Consumer,Ahmedabad,West,India,2024-04-04
+17,C00017,Customer 0017,Corporate,Lucknow,North,India,2024-01-16
+18,C00018,Customer 0018,Consumer,Chandigarh,North,India,2024-02-05
+19,C00019,Customer 0019,Consumer,Kochi,South,India,2024-03-02
+20,C00020,Customer 0020,Corporate,Bengaluru,South,India,2024-03-01
+21,C00021,Customer 0021,Corporate,Chennai,South,India,2024-02-01
+22,C00022,Customer 0022,Corporate,Surat,West,India,2024-03-06
+23,C00023,Customer 0023,Consumer,Pune,West,India,2024-03-28
+24,C00024,Customer 0024,Consumer,Lucknow,North,India,2024-02-24
+25,C00025,Customer 0025,Consumer,Kochi,South,India,2024-02-10
+26,C00026,Customer 0026,Consumer,Chennai,South,India,2024-01-29
+27,C00027,Customer 0027,Consumer,Bhubaneswar,East,India,2024-03-20
+28,C00028,Customer 0028,Consumer,Chennai,South,India,2024-03-28
+29,C00029,Customer 0029,Corporate,Chennai,South,India,2024-06-06
+30,C00030,Customer 0030,Consumer,Ahmedabad,West,India,2024-06-11
+31,C00031,Customer 0031,Consumer,Surat,West,India,2024-01-04
+32,C00032,Customer 0032,Consumer,Jaipur,North,India,2024-02-13
+33,C00033,Customer 0033,Small Business,Ahmedabad,West,India,2024-02-22
+34,C00034,Customer 0034,Consumer,Pune,West,India,2024-08-21
+35,C00035,Customer 0035,Corporate,Bengaluru,South,India,2024-08-10
+36,C00036,Customer 0036,Consumer,Guwahati,East,India,2024-01-24
+37,C00037,Customer 0037,Small Business,Surat,West,India,2024-01-28
+38,C00038,Customer 0038,Small Business,Surat,West,India,2024-03-27
+39,C00039,Customer 0039,Consumer,Hyderabad,South,India,2024-01-15
+40,C00040,Customer 0040,Consumer,Chandigarh,North,India,2024-01-11
+41,C00041,Customer 0041,Corporate,Bhubaneswar,East,India,2024-01-26
+42,C00042,Customer 0042,Corporate,Kochi,South,India,2024-03-11
+43,C00043,Customer 0043,Corporate,Lucknow,North,India,2024-01-10
+44,C00044,Customer 0044,Corporate,Mumbai,West,India,2024-03-23
+45,C00045,Customer 0045,Consumer,Bengaluru,South,India,2024-02-28
+46,C00046,Customer 0046,Small Business,Ahmedabad,West,India,2024-01-06
+47,C00047,Customer 0047,Consumer,Lucknow,North,India,2024-01-03
+48,C00048,Customer 0048,Consumer,Chandigarh,North,India,2024-02-06
+49,C00049,Customer 0049,Corporate,Hyderabad,South,India,2024-02-28
+50,C00050,Customer 0050,Consumer,Mumbai,West,India,2024-02-29
+51,C00051,Customer 0051,Consumer,Delhi,North,India,2024-05-03
+52,C00052,Customer 0052,Consumer,Hyderabad,South,India,2024-02-13
+53,C00053,Customer 0053,Consumer,Pune,West,India,2024-02-04
+54,C00054,Customer 0054,Consumer,Pune,West,India,2024-01-12
+55,C00055,Customer 0055,Corporate,Pune,West,India,2024-03-10
+56,C00056,Customer 0056,Corporate,Kolkata,East,India,2024-01-09
+57,C00057,Customer 0057,Consumer,Bengaluru,South,India,2024-03-22
+58,C00058,Customer 0058,Corporate,Lucknow,North,India,2024-02-20
+59,C00059,Customer 0059,Consumer,Ahmedabad,West,India,2024-02-22
+60,C00060,Customer 0060,Consumer,Bengaluru,South,India,2024-02-27
+61,C00061,Customer 0061,Small Business,Bengaluru,South,India,2024-02-17
+62,C00062,Customer 0062,Consumer,Delhi,North,India,2024-01-09
+63,C00063,Customer 0063,Small Business,Surat,West,India,2024-05-07
+64,C00064,Customer 0064,Consumer,Mumbai,West,India,2024-05-23
+65,C00065,Customer 0065,Consumer,Jaipur,North,India,2024-11-22
+66,C00066,Customer 0066,Corporate,Bengaluru,South,India,2024-02-18
+67,C00067,Customer 0067,Consumer,Patna,East,India,2024-03-19
+68,C00068,Customer 0068,Small Business,Chandigarh,North,India,2024-03-13
+69,C00069,Customer 0069,Consumer,Chennai,South,India,2024-01-27
+70,C00070,Customer 0070,Small Business,Delhi,North,India,2024-01-02
+71,C00071,Customer 0071,Small Business,Mumbai,West,India,2024-03-09
+72,C00072,Customer 0072,Consumer,Chennai,South,India,2024-03-07
+73,C00073,Customer 0073,Small Business,Ahmedabad,West,India,2024-01-17
+74,C00074,Customer 0074,Corporate,Surat,West,India,2024-03-20
+75,C00075,Customer 0075,Consumer,Kochi,South,India,2024-05-05
+76,C00076,Customer 0076,Consumer,Pune,West,India,2024-01-11
+77,C00077,Customer 0077,Corporate,Bengaluru,South,India,2024-01-26
+78,C00078,Customer 0078,Corporate,Chandigarh,North,India,2024-04-05
+79,C00079,Customer 0079,Corporate,Lucknow,North,India,2024-01-15
+80,C00080,Customer 0080,Consumer,Mumbai,West,India,2024-10-08
+81,C00081,Customer 0081,Small Business,Chandigarh,North,India,2024-03-16
+82,C00082,Customer 0082,Consumer,Surat,West,India,2024-01-07
+83,C00083,Customer 0083,Consumer,Pune,West,India,2024-06-25
+84,C00084,Customer 0084,Consumer,Guwahati,East,India,2024-01-18
+85,C00085,Customer 0085,Corporate,Lucknow,North,India,2024-05-17
+86,C00086,Customer 0086,Corporate,Chennai,South,India,2024-01-01
+87,C00087,Customer 0087,Consumer,Hyderabad,South,India,2024-02-01
+88,C00088,Customer 0088,Small Business,Mumbai,West,India,2024-04-03
+89,C00089,Customer 0089,Small Business,Hyderabad,South,India,2024-03-02
+90,C00090,Customer 0090,Small Business,Bengaluru,South,India,2024-02-07
+91,C00091,Customer 0091,Consumer,Chandigarh,North,India,2024-05-11
+92,C00092,Customer 0092,Consumer,Patna,East,India,2024-01-13
+93,C00093,Customer 0093,Corporate,Kolkata,East,India,2024-02-23
+94,C00094,Customer 0094,Corporate,Delhi,North,India,2024-05-30
+95,C00095,Customer 0095,Corporate,Chennai,South,India,2024-10-02
+96,C00096,Customer 0096,Consumer,Delhi,North,India,2024-02-26
+97,C00097,Customer 0097,Consumer,Hyderabad,South,India,2024-01-27
+98,C00098,Customer 0098,Consumer,Pune,West,India,2024-01-23
+99,C00099,Customer 0099,Corporate,Pune,West,India,2024-02-06
+100,C00100,Customer 0100,Small Business,Jaipur,North,India,2024-02-12
+101,C00101,Customer 0101,Corporate,Kochi,South,India,2024-01-13
+102,C00102,Customer 0102,Corporate,Kochi,South,India,2024-05-31
+103,C00103,Customer 0103,Consumer,Jaipur,North,India,2024-03-06
+104,C00104,Customer 0104,Consumer,Delhi,North,India,2024-01-27
+105,C00105,Customer 0105,Consumer,Delhi,North,India,2024-05-03
+106,C00106,Customer 0106,Small Business,Bengaluru,South,India,2024-01-01
+107,C00107,Customer 0107,Small Business,Mumbai,West,India,2024-02-21
+108,C00108,Customer 0108,Consumer,Surat,West,India,2024-06-13
+109,C00109,Customer 0109,Consumer,Hyderabad,South,India,2024-05-10
+110,C00110,Customer 0110,Consumer,Patna,East,India,2024-03-11
+111,C00111,Customer 0111,Consumer,Patna,East,India,2024-03-03
+112,C00112,Customer 0112,Corporate,Hyderabad,South,India,2024-04-05
+113,C00113,Customer 0113,Corporate,Mumbai,West,India,2024-01-02
+114,C00114,Customer 0114,Consumer,Bengaluru,South,India,2024-01-06
+115,C00115,Customer 0115,Consumer,Lucknow,North,India,2024-04-17
+116,C00116,Customer 0116,Consumer,Kolkata,East,India,2024-03-31
+117,C00117,Customer 0117,Corporate,Bengaluru,South,India,2024-01-06
+118,C00118,Customer 0118,Corporate,Delhi,North,India,2024-03-15
+119,C00119,Customer 0119,Corporate,Mumbai,West,India,2024-05-20
+120,C00120,Customer 0120,Small Business,Chandigarh,North,India,2024-01-24
+121,C00121,Customer 0121,Consumer,Bengaluru,South,India,2024-02-25
+122,C00122,Customer 0122,Consumer,Bhubaneswar,East,India,2024-05-21
+123,C00123,Customer 0123,Consumer,Lucknow,North,India,2024-01-27
+124,C00124,Customer 0124,Corporate,Mumbai,West,India,2024-04-09
+125,C00125,Customer 0125,Small Business,Pune,West,India,2024-02-03
+126,C00126,Customer 0126,Consumer,Hyderabad,South,India,2024-01-16
+127,C00127,Customer 0127,Consumer,Guwahati,East,India,2024-06-23
+128,C00128,Customer 0128,Consumer,Surat,West,India,2024-01-08
+129,C00129,Customer 0129,Corporate,Guwahati,East,India,2024-05-24
+130,C00130,Customer 0130,Consumer,Mumbai,West,India,2024-02-03
+131,C00131,Customer 0131,Corporate,Delhi,North,India,2024-01-14
+132,C00132,Customer 0132,Small Business,Pune,West,India,2024-02-29
+133,C00133,Customer 0133,Small Business,Hyderabad,South,India,2024-04-26
+134,C00134,Customer 0134,Consumer,Ahmedabad,West,India,2024-02-10
+135,C00135,Customer 0135,Corporate,Mumbai,West,India,2024-03-06
+136,C00136,Customer 0136,Consumer,Kochi,South,India,2024-07-19
+137,C00137,Customer 0137,Consumer,Bhubaneswar,East,India,2024-02-08
+138,C00138,Customer 0138,Consumer,Chandigarh,North,India,2024-03-04
+139,C00139,Customer 0139,Consumer,Mumbai,West,India,2024-03-25
+140,C00140,Customer 0140,Consumer,Ahmedabad,West,India,2024-01-17
+141,C00141,Customer 0141,Consumer,Jaipur,North,India,2024-11-04
+142,C00142,Customer 0142,Corporate,Kolkata,East,India,2024-02-06
+143,C00143,Customer 0143,Consumer,Pune,West,India,2024-09-24
+144,C00144,Customer 0144,Consumer,Chennai,South,India,2024-02-02
+145,C00145,Customer 0145,Corporate,Chennai,South,India,2024-04-12
+146,C00146,Customer 0146,Corporate,Mumbai,West,India,2024-02-07
+147,C00147,Customer 0147,Consumer,Chennai,South,India,2024-02-07
+148,C00148,Customer 0148,Small Business,Bhubaneswar,East,India,2024-01-03
+149,C00149,Customer 0149,Corporate,Kochi,South,India,2024-01-01
+150,C00150,Customer 0150,Corporate,Pune,West,India,2024-05-06
+151,C00151,Customer 0151,Corporate,Ahmedabad,West,India,2024-02-29
+152,C00152,Customer 0152,Small Business,Jaipur,North,India,2024-01-17
+153,C00153,Customer 0153,Corporate,Jaipur,North,India,2024-06-01
+154,C00154,Customer 0154,Corporate,Surat,West,India,2024-03-19
+155,C00155,Customer 0155,Consumer,Mumbai,West,India,2024-05-15
+156,C00156,Customer 0156,Consumer,Mumbai,West,India,2024-01-19
+157,C00157,Customer 0157,Consumer,Chennai,South,India,2024-01-25
+158,C00158,Customer 0158,Corporate,Kochi,South,India,2024-03-19
+159,C00159,Customer 0159,Consumer,Bengaluru,South,India,2024-03-22
+160,C00160,Customer 0160,Corporate,Bengaluru,South,India,2024-01-08
+161,C00161,Customer 0161,Consumer,Hyderabad,South,India,2024-01-12
+162,C00162,Customer 0162,Corporate,Patna,East,India,2024-06-08
+163,C00163,Customer 0163,Corporate,Kolkata,East,India,2024-05-17
+164,C00164,Customer 0164,Consumer,Pune,West,India,2024-04-05
+165,C00165,Customer 0165,Consumer,Jaipur,North,India,2024-05-20
+166,C00166,Customer 0166,Consumer,Hyderabad,South,India,2024-05-26
+167,C00167,Customer 0167,Consumer,Pune,West,India,2024-03-26
+168,C00168,Customer 0168,Consumer,Bhubaneswar,East,India,2024-04-07
+169,C00169,Customer 0169,Small Business,Delhi,North,India,2024-07-03
+170,C00170,Customer 0170,Consumer,Ahmedabad,West,India,2024-02-10
+171,C00171,Customer 0171,Consumer,Pune,West,India,2024-03-17
+172,C00172,Customer 0172,Consumer,Patna,East,India,2024-06-16
+173,C00173,Customer 0173,Small Business,Jaipur,North,India,2024-01-25
+174,C00174,Customer 0174,Corporate,Delhi,North,India,2024-02-14
+175,C00175,Customer 0175,Consumer,Lucknow,North,India,2024-02-09
+176,C00176,Customer 0176,Corporate,Delhi,North,India,2024-05-02
+177,C00177,Customer 0177,Corporate,Mumbai,West,India,2024-01-20
+178,C00178,Customer 0178,Corporate,Guwahati,East,India,2024-01-04
+179,C00179,Customer 0179,Corporate,Ahmedabad,West,India,2024-06-14
+180,C00180,Customer 0180,Corporate,Lucknow,North,India,2024-02-13
+181,C00181,Customer 0181,Consumer,Bhubaneswar,East,India,2024-03-14
+182,C00182,Customer 0182,Consumer,Kolkata,East,India,2024-01-22
+183,C00183,Customer 0183,Consumer,Kochi,South,India,2024-01-23
+184,C00184,Customer 0184,Consumer,Surat,West,India,2024-04-24
+185,C00185,Customer 0185,Small Business,Pune,West,India,2024-02-28
+186,C00186,Customer 0186,Corporate,Bengaluru,South,India,2024-03-03
+187,C00187,Customer 0187,Consumer,Jaipur,North,India,2024-02-27
+188,C00188,Customer 0188,Corporate,Bengaluru,South,India,2024-06-23
+189,C00189,Customer 0189,Corporate,Guwahati,East,India,2024-05-27
+190,C00190,Customer 0190,Small Business,Mumbai,West,India,2024-02-14
+191,C00191,Customer 0191,Consumer,Patna,East,India,2024-01-14
+192,C00192,Customer 0192,Corporate,Pune,West,India,2024-01-15
+193,C00193,Customer 0193,Small Business,Ahmedabad,West,India,2024-04-26
+194,C00194,Customer 0194,Consumer,Chandigarh,North,India,2024-01-19
+195,C00195,Customer 0195,Corporate,Bhubaneswar,East,India,2024-03-30
+196,C00196,Customer 0196,Consumer,Pune,West,India,2024-02-21
+197,C00197,Customer 0197,Small Business,Pune,West,India,2024-01-13
+198,C00198,Customer 0198,Consumer,Ahmedabad,West,India,2025-02-16
+199,C00199,Customer 0199,Small Business,Ahmedabad,West,India,2024-03-15
+200,C00200,Customer 0200,Consumer,Jaipur,North,India,2024-02-06
+201,C00201,Customer 0201,Consumer,Bengaluru,South,India,2024-03-09
+202,C00202,Customer 0202,Small Business,Hyderabad,South,India,2024-01-01
+203,C00203,Customer 0203,Corporate,Hyderabad,South,India,2024-04-30
+204,C00204,Customer 0204,Consumer,Bhubaneswar,East,India,2024-02-12
+205,C00205,Customer 0205,Corporate,Pune,West,India,2024-03-03
+206,C00206,Customer 0206,Consumer,Guwahati,East,India,2024-02-06
+207,C00207,Customer 0207,Consumer,Lucknow,North,India,2024-09-04
+208,C00208,Customer 0208,Corporate,Bhubaneswar,East,India,2024-02-07
+209,C00209,Customer 0209,Small Business,Ahmedabad,West,India,2024-02-20
+210,C00210,Customer 0210,Corporate,Mumbai,West,India,2024-01-20
+211,C00211,Customer 0211,Corporate,Guwahati,East,India,2024-05-25
+212,C00212,Customer 0212,Corporate,Mumbai,West,India,2024-03-16
+213,C00213,Customer 0213,Consumer,Bengaluru,South,India,2024-03-26
+214,C00214,Customer 0214,Corporate,Bengaluru,South,India,2024-01-06
+215,C00215,Customer 0215,Corporate,Surat,West,India,2024-01-06
+216,C00216,Customer 0216,Consumer,Pune,West,India,2024-02-28
+217,C00217,Customer 0217,Consumer,Jaipur,North,India,2024-04-17
+218,C00218,Customer 0218,Consumer,Mumbai,West,India,2024-03-27
+219,C00219,Customer 0219,Consumer,Bengaluru,South,India,2024-05-20
+220,C00220,Customer 0220,Small Business,Chennai,South,India,2024-01-29
+221,C00221,Customer 0221,Consumer,Pune,West,India,2024-01-26
+222,C00222,Customer 0222,Corporate,Bengaluru,South,India,2024-05-07
+223,C00223,Customer 0223,Consumer,Pune,West,India,2024-01-15
+224,C00224,Customer 0224,Corporate,Chennai,South,India,2024-04-02
+225,C00225,Customer 0225,Consumer,Hyderabad,South,India,2024-03-05
+226,C00226,Customer 0226,Small Business,Surat,West,India,2024-01-05
+227,C00227,Customer 0227,Small Business,Mumbai,West,India,2024-03-28
+228,C00228,Customer 0228,Small Business,Ahmedabad,West,India,2024-09-07
+229,C00229,Customer 0229,Small Business,Jaipur,North,India,2024-03-16
+230,C00230,Customer 0230,Consumer,Guwahati,East,India,2025-04-01
+231,C00231,Customer 0231,Corporate,Lucknow,North,India,2024-01-12
+232,C00232,Customer 0232,Corporate,Chandigarh,North,India,2024-01-19
+233,C00233,Customer 0233,Consumer,Bengaluru,South,India,2024-04-11
+234,C00234,Customer 0234,Small Business,Hyderabad,South,India,2024-02-10
+235,C00235,Customer 0235,Consumer,Chandigarh,North,India,2024-06-13
+236,C00236,Customer 0236,Consumer,Hyderabad,South,India,2024-02-14
+237,C00237,Customer 0237,Small Business,Pune,West,India,2024-01-09
+238,C00238,Customer 0238,Consumer,Guwahati,East,India,2024-01-19
+239,C00239,Customer 0239,Consumer,Bengaluru,South,India,2024-01-21
+240,C00240,Customer 0240,Consumer,Chandigarh,North,India,2024-05-10
+241,C00241,Customer 0241,Consumer,Lucknow,North,India,2024-04-11
+242,C00242,Customer 0242,Corporate,Chandigarh,North,India,2024-02-12
+243,C00243,Customer 0243,Corporate,Bengaluru,South,India,2024-03-18
+244,C00244,Customer 0244,Consumer,Hyderabad,South,India,2024-02-19
+245,C00245,Customer 0245,Consumer,Kolkata,East,India,2024-02-08
+246,C00246,Customer 0246,Consumer,Lucknow,North,India,2024-01-11
+247,C00247,Customer 0247,Small Business,Bengaluru,South,India,2024-03-11
+248,C00248,Customer 0248,Small Business,Mumbai,West,India,2024-04-11
+249,C00249,Customer 0249,Corporate,Chennai,South,India,2024-01-03
+250,C00250,Customer 0250,Small Business,Bhubaneswar,East,India,2024-01-04
+251,C00251,Customer 0251,Consumer,Jaipur,North,India,2024-02-07
+252,C00252,Customer 0252,Small Business,Lucknow,North,India,2024-03-23
+253,C00253,Customer 0253,Corporate,Lucknow,North,India,2024-01-13
+254,C00254,Customer 0254,Corporate,Ahmedabad,West,India,2024-02-02
+255,C00255,Customer 0255,Corporate,Bengaluru,South,India,2024-03-17
+256,C00256,Customer 0256,Corporate,Pune,West,India,2024-02-02
+257,C00257,Customer 0257,Consumer,Kolkata,East,India,2024-03-17
+258,C00258,Customer 0258,Small Business,Hyderabad,South,India,2024-02-12
+259,C00259,Customer 0259,Consumer,Lucknow,North,India,2024-01-20
+260,C00260,Customer 0260,Consumer,Pune,West,India,2024-03-02
+261,C00261,Customer 0261,Corporate,Hyderabad,South,India,2024-05-22
+262,C00262,Customer 0262,Small Business,Surat,West,India,2024-05-08
+263,C00263,Customer 0263,Consumer,Bhubaneswar,East,India,2024-01-20
+264,C00264,Customer 0264,Consumer,Chandigarh,North,India,2024-05-20
+265,C00265,Customer 0265,Corporate,Pune,West,India,2024-04-06
+266,C00266,Customer 0266,Small Business,Mumbai,West,India,2024-09-14
+267,C00267,Customer 0267,Corporate,Surat,West,India,2024-02-20
+268,C00268,Customer 0268,Consumer,Hyderabad,South,India,2024-03-16
+269,C00269,Customer 0269,Consumer,Lucknow,North,India,2024-04-08
+270,C00270,Customer 0270,Consumer,Ahmedabad,West,India,2024-10-31
+271,C00271,Customer 0271,Consumer,Mumbai,West,India,2024-03-26
+272,C00272,Customer 0272,Small Business,Patna,East,India,2024-05-29
+273,C00273,Customer 0273,Small Business,Patna,East,India,2024-07-14
+274,C00274,Customer 0274,Corporate,Kochi,South,India,2024-06-25
+275,C00275,Customer 0275,Small Business,Hyderabad,South,India,2024-01-30
+276,C00276,Customer 0276,Small Business,Pune,West,India,2024-02-02
+277,C00277,Customer 0277,Consumer,Lucknow,North,India,2024-01-26
+278,C00278,Customer 0278,Consumer,Ahmedabad,West,India,2024-05-21
+279,C00279,Customer 0279,Consumer,Mumbai,West,India,2024-04-24
+280,C00280,Customer 0280,Consumer,Bengaluru,South,India,2024-02-11
+281,C00281,Customer 0281,Consumer,Kochi,South,India,2024-10-16
+282,C00282,Customer 0282,Consumer,Pune,West,India,2024-10-29
+283,C00283,Customer 0283,Consumer,Surat,West,India,2024-03-09
+284,C00284,Customer 0284,Corporate,Lucknow,North,India,2024-03-07
+285,C00285,Customer 0285,Corporate,Jaipur,North,India,2024-05-28
+286,C00286,Customer 0286,Small Business,Jaipur,North,India,2024-05-24
+287,C00287,Customer 0287,Consumer,Delhi,North,India,2024-08-26
+288,C00288,Customer 0288,Consumer,Lucknow,North,India,2024-01-19
+289,C00289,Customer 0289,Corporate,Ahmedabad,West,India,2024-01-13
+290,C00290,Customer 0290,Consumer,Bhubaneswar,East,India,2024-01-10
+291,C00291,Customer 0291,Consumer,Bengaluru,South,India,2024-03-16
+292,C00292,Customer 0292,Small Business,Chennai,South,India,2024-04-16
+293,C00293,Customer 0293,Small Business,Bhubaneswar,East,India,2024-07-31
+294,C00294,Customer 0294,Corporate,Kochi,South,India,2024-01-21
+295,C00295,Customer 0295,Consumer,Chandigarh,North,India,2024-01-10
+296,C00296,Customer 0296,Small Business,Delhi,North,India,2024-02-07
+297,C00297,Customer 0297,Corporate,Jaipur,North,India,2024-06-02
+298,C00298,Customer 0298,Consumer,Pune,West,India,2024-05-05
+299,C00299,Customer 0299,Corporate,Delhi,North,India,2024-01-24
+300,C00300,Customer 0300,Corporate,Patna,East,India,2024-01-04
+301,C00301,Customer 0301,Consumer,Patna,East,India,2024-01-20
+302,C00302,Customer 0302,Consumer,Hyderabad,South,India,2024-03-02
+303,C00303,Customer 0303,Corporate,Surat,West,India,2024-06-07
+304,C00304,Customer 0304,Consumer,Chennai,South,India,2024-02-09
+305,C00305,Customer 0305,Consumer,Chandigarh,North,India,2024-08-22
+306,C00306,Customer 0306,Corporate,Lucknow,North,India,2024-05-21
+307,C00307,Customer 0307,Consumer,Bhubaneswar,East,India,2024-02-02
+308,C00308,Customer 0308,Consumer,Kochi,South,India,2024-03-23
+309,C00309,Customer 0309,Consumer,Surat,West,India,2024-02-24
+310,C00310,Customer 0310,Consumer,Jaipur,North,India,2024-02-08
+311,C00311,Customer 0311,Consumer,Delhi,North,India,2024-01-29
+312,C00312,Customer 0312,Corporate,Ahmedabad,West,India,2024-01-20
+313,C00313,Customer 0313,Consumer,Delhi,North,India,2024-08-25
+314,C00314,Customer 0314,Small Business,Delhi,North,India,2024-04-11
+315,C00315,Customer 0315,Consumer,Pune,West,India,2024-05-07
+316,C00316,Customer 0316,Consumer,Bengaluru,South,India,2024-03-12
+317,C00317,Customer 0317,Consumer,Surat,West,India,2024-01-23
+318,C00318,Customer 0318,Corporate,Delhi,North,India,2024-01-03
+319,C00319,Customer 0319,Corporate,Bhubaneswar,East,India,2024-01-05
+320,C00320,Customer 0320,Consumer,Chandigarh,North,India,2024-02-20
+321,C00321,Customer 0321,Small Business,Bengaluru,South,India,2024-09-06
+322,C00322,Customer 0322,Consumer,Jaipur,North,India,2024-02-27
+323,C00323,Customer 0323,Small Business,Chennai,South,India,2024-03-30
+324,C00324,Customer 0324,Small Business,Jaipur,North,India,2024-01-18
+325,C00325,Customer 0325,Small Business,Ahmedabad,West,India,2024-02-01
+326,C00326,Customer 0326,Consumer,Chennai,South,India,2024-03-05
+327,C00327,Customer 0327,Corporate,Pune,West,India,2024-04-08
+328,C00328,Customer 0328,Corporate,Delhi,North,India,2024-01-03
+329,C00329,Customer 0329,Corporate,Ahmedabad,West,India,2024-04-27
+330,C00330,Customer 0330,Corporate,Surat,West,India,2024-07-31
+331,C00331,Customer 0331,Consumer,Ahmedabad,West,India,2024-01-20
+332,C00332,Customer 0332,Corporate,Ahmedabad,West,India,2024-07-09
+333,C00333,Customer 0333,Consumer,Patna,East,India,2024-01-24
+334,C00334,Customer 0334,Small Business,Kolkata,East,India,2024-04-04
+335,C00335,Customer 0335,Corporate,Mumbai,West,India,2024-05-20
+336,C00336,Customer 0336,Consumer,Surat,West,India,2024-01-25
+337,C00337,Customer 0337,Corporate,Hyderabad,South,India,2024-03-18
+338,C00338,Customer 0338,Consumer,Kochi,South,India,2024-03-29
+339,C00339,Customer 0339,Consumer,Surat,West,India,2024-04-04
+340,C00340,Customer 0340,Corporate,Bhubaneswar,East,India,2024-01-18
+341,C00341,Customer 0341,Small Business,Pune,West,India,2024-06-19
+342,C00342,Customer 0342,Small Business,Kochi,South,India,2024-04-15
+343,C00343,Customer 0343,Consumer,Surat,West,India,2025-05-13
+344,C00344,Customer 0344,Small Business,Pune,West,India,2024-02-23
+345,C00345,Customer 0345,Consumer,Chennai,South,India,2025-01-08
+346,C00346,Customer 0346,Consumer,Hyderabad,South,India,2024-01-21
+347,C00347,Customer 0347,Corporate,Kolkata,East,India,2024-05-16
+348,C00348,Customer 0348,Consumer,Guwahati,East,India,2024-01-29
+349,C00349,Customer 0349,Consumer,Surat,West,India,2024-01-04
+350,C00350,Customer 0350,Consumer,Bhubaneswar,East,India,2024-01-03
+351,C00351,Customer 0351,Corporate,Surat,West,India,2024-03-08
+352,C00352,Customer 0352,Small Business,Chandigarh,North,India,2024-01-11
+353,C00353,Customer 0353,Corporate,Ahmedabad,West,India,2024-01-11
+354,C00354,Customer 0354,Consumer,Mumbai,West,India,2024-01-11
+355,C00355,Customer 0355,Consumer,Hyderabad,South,India,2024-01-25
+356,C00356,Customer 0356,Consumer,Bhubaneswar,East,India,2024-03-23
+357,C00357,Customer 0357,Small Business,Kochi,South,India,2024-05-09
+358,C00358,Customer 0358,Consumer,Bengaluru,South,India,2024-03-26
+359,C00359,Customer 0359,Corporate,Guwahati,East,India,2024-06-25
+360,C00360,Customer 0360,Consumer,Mumbai,West,India,2024-01-22
+361,C00361,Customer 0361,Corporate,Surat,West,India,2024-03-30
+362,C00362,Customer 0362,Consumer,Surat,West,India,2024-06-08
+363,C00363,Customer 0363,Consumer,Kochi,South,India,2024-04-03
+364,C00364,Customer 0364,Corporate,Delhi,North,India,2024-03-17
+365,C00365,Customer 0365,Consumer,Lucknow,North,India,2024-01-07
+366,C00366,Customer 0366,Consumer,Delhi,North,India,2024-02-06
+367,C00367,Customer 0367,Corporate,Chennai,South,India,2024-06-10
+368,C00368,Customer 0368,Consumer,Patna,East,India,2024-01-31
+369,C00369,Customer 0369,Consumer,Chandigarh,North,India,2024-01-01
+370,C00370,Customer 0370,Small Business,Ahmedabad,West,India,2024-01-15
+371,C00371,Customer 0371,Consumer,Kochi,South,India,2024-03-10
+372,C00372,Customer 0372,Consumer,Kochi,South,India,2024-01-04
+373,C00373,Customer 0373,Corporate,Bengaluru,South,India,2024-01-19
+374,C00374,Customer 0374,Consumer,Pune,West,India,2024-03-27
+375,C00375,Customer 0375,Corporate,Lucknow,North,India,2024-04-29
+376,C00376,Customer 0376,Consumer,Surat,West,India,2024-01-11
+377,C00377,Customer 0377,Corporate,Pune,West,India,2024-03-23
+378,C00378,Customer 0378,Consumer,Pune,West,India,2024-01-17
+379,C00379,Customer 0379,Consumer,Hyderabad,South,India,2024-01-30
+380,C00380,Customer 0380,Consumer,Surat,West,India,2024-02-10
+381,C00381,Customer 0381,Corporate,Delhi,North,India,2024-02-03
+382,C00382,Customer 0382,Consumer,Kochi,South,India,2024-03-27
+383,C00383,Customer 0383,Consumer,Guwahati,East,India,2024-03-26
+384,C00384,Customer 0384,Small Business,Hyderabad,South,India,2024-08-12
+385,C00385,Customer 0385,Consumer,Mumbai,West,India,2024-01-03
+386,C00386,Customer 0386,Corporate,Jaipur,North,India,2024-02-26
+387,C00387,Customer 0387,Consumer,Bengaluru,South,India,2024-02-08
+388,C00388,Customer 0388,Consumer,Hyderabad,South,India,2024-09-14
+389,C00389,Customer 0389,Consumer,Ahmedabad,West,India,2024-01-08
+390,C00390,Customer 0390,Small Business,Chandigarh,North,India,2024-01-30
+391,C00391,Customer 0391,Consumer,Chennai,South,India,2024-05-23
+392,C00392,Customer 0392,Consumer,Hyderabad,South,India,2024-01-07
+393,C00393,Customer 0393,Consumer,Chennai,South,India,2024-01-16
+394,C00394,Customer 0394,Corporate,Bengaluru,South,India,2024-02-19
+395,C00395,Customer 0395,Corporate,Mumbai,West,India,2024-11-12
+396,C00396,Customer 0396,Corporate,Lucknow,North,India,2024-04-02
+397,C00397,Customer 0397,Consumer,Mumbai,West,India,2024-08-30
+398,C00398,Customer 0398,Consumer,Chandigarh,North,India,2024-02-27
+399,C00399,Customer 0399,Corporate,Chennai,South,India,2024-01-05
+400,C00400,Customer 0400,Small Business,Chennai,South,India,2024-06-07
